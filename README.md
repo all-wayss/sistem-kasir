@@ -1,4 +1,4 @@
-# ☕ Sistem Kasir (Point of Sale) - Kedai Kopi Kalcer
+# ☕ Sistem Kasir (Point of Sale) - Kedai Kopi
 
 Sistem kasir (POS) berbasis desktop ringan yang dirancang untuk operasional kedai kopi berkonsep *vintage kalcer*. Aplikasi ini mengintegrasikan antarmuka grafis (GUI) modern dengan sistem manajemen basis data untuk memfasilitasi transaksi secara *real-time* dan otomatisasi pelaporan bisnis.
 
